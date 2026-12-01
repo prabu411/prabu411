@@ -15,7 +15,6 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-240%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
 [![HackerRank](https://img.shields.io/badge/HackerRank-3%E2%98%85%20Python%20%2F%20SQL%20%2F%20C-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](YOUR_HACKERRANK_URL)
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat-square)
 
 </div>
 
