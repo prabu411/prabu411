@@ -28,7 +28,6 @@ class Ganeshprabu:
     def __init__(self):
         self.role      = "ML Engineer & Full-Stack Developer (in the making)"
         self.college   = "Sri Eshwar College of Engineering — B.E CSE (2024–2028)"
-        self.cgpa      = 8.16          # up to 4th semester
         self.focus     = ["Computer Vision", "Edge AI", "RAG / LLMs", "MERN Stack"]
         self.currently = "Building real-time AI systems for railway & public safety"
 ```
@@ -157,9 +156,9 @@ I'm always up for conversations about **Edge AI, Computer Vision, RAG systems an
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/ganesh-prabu-7b2a28318)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganeshprabu.bo2024cse@sece.ac.in)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ganeshprabu-portfolio.vercel.app/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
